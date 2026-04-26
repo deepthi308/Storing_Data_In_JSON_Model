@@ -1,0 +1,146 @@
+<mvc:View
+    controllerName="com.mandeep.zstoringdatainmodel.controller.EmployeeRegistration"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="{i18n>employeeRegistration}"
+        titleAlignment="Center"
+    >
+        <content>
+            <VBox
+                width="100%"
+                class="sapUiSmallMargin"
+            >
+                <VBox width="34%">
+                    <!-- Personal Details -->
+                    <Title
+                        text="Personal Details"
+                        level="H2"
+                        class="sapUiTinyMarginTop sapUiTinyMarginBottom"
+                    />
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="Name"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="nameInput"
+                            placeholder="Enter Name"
+                            width="340px"
+                        />
+                    </HBox>
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="Email"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="emailInput"
+                            placeholder="Enter Email"
+                            width="340px"
+                        />
+                    </HBox>
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="Phone"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="phoneInput"
+                            placeholder="Enter Phone"
+                            width="340px"
+                        />
+                    </HBox>
+                </VBox>
+
+                <VBox
+                    width="34%"
+                    class="sapUiSmallMarginTop"
+                >
+                    <!-- Address Details -->
+                    <Title
+                        text="Address Details"
+                        level="H2"
+                        class="sapUiTinyMarginTop sapUiTinyMarginBottom"
+                    />
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="Street"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="streetInput"
+                            placeholder="Enter Street"
+                            width="340px"
+                        />
+                    </HBox>
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="City"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="cityInput"
+                            placeholder="Enter City"
+                            width="340px"
+                        />
+                    </HBox>
+
+                    <HBox
+                        alignItems="Center"
+                        justifyContent="SpaceBetween"
+                    >
+                        <Label
+                            text="Pincode"
+                            showColon="true"
+                            width="60px"
+                        />
+                        <Input
+                            id="pincodeInput"
+                            placeholder="Enter Pincode"
+                            width="340px"
+                        />
+                    </HBox>
+                </VBox>
+            </VBox>
+        </content>
+
+        <footer>
+            <Toolbar>
+                <ToolbarSpacer />
+                <Button
+                    text="Preview Profile"
+                    press="onPreviewPress"
+                    type="Emphasized"
+                />
+            </Toolbar>
+        </footer>
+    </Page>
+</mvc:View>
